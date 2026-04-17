@@ -1,0 +1,62 @@
+/*
+ * Theme-mapped tokens. Default = dark (per Figma "Filled - Dark" frames).
+ * `:root[data-theme="light"]` overrides for light theme.
+ */
+
+:root {
+  /* surfaces */
+  --bg-page: var(--color-neutral-900);
+  --bg-surface: var(--color-neutral-800);
+  --bg-elevated: var(--color-neutral-700);
+
+  /* borders */
+  --border-default: var(--color-neutral-700);
+  --border-input: var(--color-neutral-700);
+
+  /* text */
+  --text-primary: var(--color-neutral-100);
+  --text-secondary: var(--color-neutral-200);
+  --text-on-accent: var(--color-neutral-900);
+
+  /* progress bar (letter density) */
+  --progress-track: var(--color-neutral-800);
+  --progress-fill: var(--color-purple-400);
+
+  /* backgrounds referencing page image (pattern noise) */
+  --bg-image: url('/assets/images/bg-dark-theme.png');
+
+  /* logo switch */
+  --logo-image: url('/assets/images/logo-dark-theme.svg');
+
+  /* theme-toggle icon (moon for dark → click switches to light/sun) */
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --bg-page: #ffffff;
+  --bg-surface: var(--color-neutral-100);
+  --bg-elevated: var(--color-neutral-100);
+
+  --border-default: var(--color-neutral-200);
+  --border-input: var(--color-neutral-200);
+
+  --text-primary: var(--color-neutral-900);
+  --text-secondary: var(--color-neutral-700);
+  --text-on-accent: var(--color-neutral-900);
+
+  --progress-track: var(--color-neutral-100);
+  --progress-fill: var(--color-purple-400);
+
+  --bg-image: url('/assets/images/bg-light-theme.png');
+  --logo-image: url('/assets/images/logo-light-theme.svg');
+
+  color-scheme: light;
+}
+
+/* Accent colors for stat cards stay constant across themes */
+:root {
+  --accent-character: var(--color-purple-400);
+  --accent-word: var(--color-yellow-500);
+  --accent-sentence: var(--color-orange-500);
+  --accent-warning: var(--color-orange-500);
+}
