@@ -38,7 +38,7 @@ Users should be able to:
 
 #### Mobile — 375px
 
-![Mobile 375px](./screenshots/mobile-375.png)
+<img src="./screenshots/mobile-375.png" alt="Mobile 375px" width="375" />
 
 ### Links
 
