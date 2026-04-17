@@ -5,6 +5,16 @@
   text-decoration: none;
   color: inherit;
   border-radius: var(--radius-8);
+  transition: opacity var(--transition-fast);
+}
+
+.brand:hover {
+  opacity: 0.85;
+}
+
+.brand:focus-visible {
+  outline: 2px solid var(--color-purple-400);
+  outline-offset: 4px;
 }
 
 .brand__logo {
@@ -30,6 +40,11 @@
 
 :root[data-theme='light'] .theme-toggle:hover {
   background-color: var(--color-neutral-200);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--color-purple-400);
+  outline-offset: 2px;
 }
 
 .theme-toggle__icon {
@@ -114,6 +129,16 @@
   accent-color: var(--color-purple-400);
   border-radius: var(--space-050);
   cursor: pointer;
+  transition: outline var(--transition-fast);
+}
+
+.option__checkbox:focus-visible {
+  outline: 2px solid var(--color-purple-400);
+  outline-offset: 2px;
+}
+
+.option:hover .option__label {
+  color: var(--color-purple-400);
 }
 
 .option__number {
@@ -264,6 +289,11 @@
 
 .density__toggle:hover {
   color: var(--color-purple-400);
+}
+
+.density__toggle:focus-visible {
+  outline: 2px solid var(--color-purple-400);
+  outline-offset: 2px;
 }
 
 .density__toggle[aria-expanded='true'] .density__toggle-icon {
