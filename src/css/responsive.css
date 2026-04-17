@@ -61,3 +61,50 @@
     min-height: 140px;
   }
 }
+
+/* ----------------------------------------------------------------------- */
+/* Desktop: 1024px and up                                                  */
+/* ----------------------------------------------------------------------- */
+@media (min-width: 64rem) {
+  .page {
+    max-width: var(--content-max);
+    padding-inline: var(--space-400);
+    padding-block: var(--space-400) var(--space-800);
+    gap: var(--space-600);
+  }
+
+  .main {
+    gap: var(--space-600);
+  }
+
+  .hero__title {
+    font-size: 4rem;                   /* 64px */
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+
+  .brand__logo {
+    height: 2.5rem;                     /* 40px */
+  }
+
+  .theme-toggle {
+    inline-size: 2.75rem;               /* 44px */
+    block-size: 2.75rem;
+  }
+
+  .composer__textarea {
+    padding: var(--space-250);
+    min-height: 200px;
+  }
+
+  .stat {
+    min-height: 150px;
+    padding: var(--space-200);
+    background-position: right -30px center;
+  }
+
+  .stat__value {
+    font-size: 4rem;                    /* 64px */
+  }
+}
+
