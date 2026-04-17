@@ -79,8 +79,10 @@
 
   .hero__title {
     font-size: 4rem;                   /* 64px */
-    max-width: 32rem;
+    max-width: 36rem;                  /* 576px, fits 2-line wrap */
     margin-inline: auto;
+    word-break: keep-all;              /* prevent split at hyphen in "real-time" */
+    hyphens: manual;
   }
 
   .brand__logo {

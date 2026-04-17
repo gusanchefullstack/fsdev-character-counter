@@ -17,6 +17,7 @@
   "author": "Gustavo Sanchez Galarza",
   "license": "MIT",
   "devDependencies": {
+    "playwright": "^1.59.1",
     "vite": "^8.0.8"
   }
 }
