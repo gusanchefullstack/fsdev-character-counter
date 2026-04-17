@@ -1,18 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+    <meta
+      name="description"
+      content="Analyze your text in real-time — character, word, and sentence counts, reading time, and letter density."
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/images/favicon-32x32.png"
+    />
     <title>Frontend Mentor | Character counter</title>
     <link rel="stylesheet" href="/src/css/main.css" />
     <script type="module" src="/src/js/main.js"></script>
   </head>
   <body>
-    <!-- Phase 3 will replace this with semantic structure -->
-    <main>
-      <h1>Character counter</h1>
-      <p>Scaffold ready. Implementation coming in Phase 3.</p>
-    </main>
+    <div class="page">
+      <header class="site-header" aria-label="Site header">
+        <a class="brand" href="/" aria-label="Character Counter — home">
+          <img
+            class="brand__logo"
+            src="/assets/images/logo-dark-theme.svg"
+            alt=""
+            width="246"
+            height="40"
+            data-logo
+          />
+        </a>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          aria-pressed="false"
+        >
+          <img
+            class="theme-toggle__icon"
+            src="/assets/images/icon-sun.svg"
+            alt=""
+            width="22"
+            height="22"
+            data-theme-icon
+          />
+        </button>
+      </header>
+
+      <main class="main" id="main">
+        <section class="hero" aria-labelledby="hero-title">
+          <h1 class="hero__title" id="hero-title">
+            Analyze your text in real-time.
+          </h1>
+        </section>
+
+        <section class="composer" aria-label="Text input and options">
+          <label for="text-input" class="visually-hidden">
+            Your text to analyze
+          </label>
+          <textarea
+            id="text-input"
+            class="composer__textarea"
+            placeholder="Start typing here… (or paste your text)"
+            spellcheck="true"
+            autocomplete="off"
+            rows="6"
+          ></textarea>
+
+          <p
+            class="composer__warning"
+            id="limit-warning"
+            role="alert"
+            aria-live="polite"
+            hidden
+          >
+            <img
+              src="/assets/images/icon-info.svg"
+              alt=""
+              width="20"
+              height="20"
+            />
+            <span id="limit-warning-text">
+              Limit reached! Your text exceeds <strong>0</strong> characters.
+            </span>
+          </p>
+
+          <div class="options" role="group" aria-label="Analysis options">
+            <label class="option">
+              <input
+                type="checkbox"
+                id="exclude-spaces"
+                class="option__checkbox"
+              />
+              <span class="option__label">Exclude Spaces</span>
+            </label>
+
+            <label class="option option--limit">
+              <input
+                type="checkbox"
+                id="set-limit"
+                class="option__checkbox"
+              />
+              <span class="option__label">Set Character Limit</span>
+              <input
+                type="number"
+                id="limit-input"
+                class="option__number"
+                min="1"
+                step="1"
+                placeholder="0"
+                aria-label="Character limit value"
+                hidden
+              />
+            </label>
+
+            <p class="reading-time" id="reading-time" aria-live="polite">
+              Approx. reading time: <strong>0</strong> minute
+            </p>
+          </div>
+        </section>
+
+        <section class="stats" aria-label="Text statistics">
+          <article class="stat stat--character">
+            <p class="stat__value" id="stat-characters" aria-live="polite">00</p>
+            <p class="stat__label">Total Characters</p>
+          </article>
+
+          <article class="stat stat--word">
+            <p class="stat__value" id="stat-words" aria-live="polite">00</p>
+            <p class="stat__label">Word Count</p>
+          </article>
+
+          <article class="stat stat--sentence">
+            <p class="stat__value" id="stat-sentences" aria-live="polite">00</p>
+            <p class="stat__label">Sentence Count</p>
+          </article>
+        </section>
+
+        <section class="density" aria-labelledby="density-title">
+          <h2 class="density__title" id="density-title">Letter Density</h2>
+
+          <p class="density__empty" id="density-empty">
+            No characters found. Start typing to see letter density.
+          </p>
+
+          <ol class="density__list" id="density-list" hidden></ol>
+
+          <button
+            type="button"
+            class="density__toggle"
+            id="density-toggle"
+            aria-expanded="false"
+            aria-controls="density-list"
+            hidden
+          >
+            <span data-toggle-label>See more</span>
+            <svg
+              class="density__toggle-icon"
+              viewBox="0 0 12 8"
+              width="12"
+              height="8"
+              aria-hidden="true"
+            >
+              <path
+                d="M1 1l5 5 5-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

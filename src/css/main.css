@@ -2,5 +2,6 @@
 @import './tokens.css';
 @import './theme.css';
 @import './base.css';
+@import './utilities.css';
 
-/* Component and layout styles land in Phase 3 & 4. */
+/* Component and layout styles land in Phase 4. */
