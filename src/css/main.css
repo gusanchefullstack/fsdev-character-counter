@@ -3,5 +3,5 @@
 @import './theme.css';
 @import './base.css';
 @import './utilities.css';
-
-/* Component and layout styles land in Phase 4. */
+@import './layout.css';
+@import './components.css';
