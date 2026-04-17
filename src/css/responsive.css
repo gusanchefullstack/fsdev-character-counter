@@ -1,0 +1,63 @@
+/*
+ * Responsive overrides.
+ * Mobile-first base lives in layout.css / components.css.
+ */
+
+/* ----------------------------------------------------------------------- */
+/* Tablet: 640px and up                                                    */
+/* ----------------------------------------------------------------------- */
+@media (min-width: 40rem) {
+  .page {
+    gap: var(--space-400);
+    padding-inline: var(--space-300);
+    padding-block: var(--space-400) var(--space-600);
+  }
+
+  .main {
+    gap: var(--space-500, 2.5rem);
+  }
+
+  .hero__title {
+    font-size: clamp(2.5rem, 2rem + 3vw, 3.5rem);
+  }
+
+  /* Brand grows */
+  .brand__logo {
+    height: 2.25rem;
+  }
+
+  /* Theme toggle grows */
+  .theme-toggle {
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    border-radius: var(--radius-8);
+  }
+
+  .theme-toggle__icon {
+    inline-size: 1.375rem;
+    block-size: 1.375rem;
+  }
+
+  /* Options sit in a row, reading time pushes right */
+  .options {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-300);
+  }
+
+  .reading-time {
+    margin-inline-start: auto;
+  }
+
+  /* Stat cards: 3 columns */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-200);
+  }
+
+  .stat {
+    min-height: 140px;
+  }
+}
